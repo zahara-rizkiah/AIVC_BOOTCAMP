@@ -1,0 +1,10 @@
+[
+  { "nama": "Kabel USB-C", "harga": 35000, "stok": 50, "gambar": "https://picsum.photos/seed/usbc/200/200" },
+  { "nama": "Adaptor 12V", "harga": 75000, "stok": 30, "gambar": "https://picsum.photos/seed/adaptor/200/200" },
+  { "nama": "Saklar Ganda", "harga": 15000, "stok": 100, "gambar": "https://picsum.photos/seed/saklar/200/200" },
+  { "nama": "Steker 3 Lubang", "harga": 12000, "stok": 80, "gambar": "https://picsum.photos/seed/steker/200/200" },
+  { "nama": "Lampu LED 10W", "harga": 45000, "stok": 25, "gambar": "https://picsum.photos/seed/lampu/200/200" },
+  { "nama": "Kabel Listrik 2.5mm", "harga": 120000, "stok": 15, "gambar": "https://picsum.photos/seed/kabel/200/200" },
+  { "nama": "MCB 6A", "harga": 55000, "stok": 40, "gambar": "https://picsum.photos/seed/mcb/200/200" },
+  { "nama": "Stop Kontak", "harga": 18000, "stok": 65, "gambar": "https://picsum.photos/seed/stopkontak/200/200" }
+]
