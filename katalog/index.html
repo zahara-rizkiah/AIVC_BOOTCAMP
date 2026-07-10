@@ -284,16 +284,6 @@
       localStorage.setItem('katalogBarang', JSON.stringify(dataBarang, null, 2));
     }
 
-    async function simpanKeFile() {
-      try {
-        await fetch('data.json', {
-          method: 'PUT',
-          headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify(dataBarang, null, 2)
-        });
-      } catch {}
-    }
-
     function updateStats() {
       const total = dataBarang.length;
       const totalStok = dataBarang.reduce((s, i) => s + Number(i.stok), 0);
@@ -398,7 +388,6 @@
         const nama = dataBarang[hapusIndex].nama;
         dataBarang.splice(hapusIndex, 1);
         simpanKeLocal();
-        simpanKeFile();
         renderTable();
         tunjukkanToast(`${nama} berhasil dihapus`, 'success');
         tutupModal();
@@ -415,7 +404,6 @@
       const gambar = document.getElementById('gambar').value.trim();
       dataBarang.push({ nama, harga, stok, gambar: gambar || '' });
       simpanKeLocal();
-      simpanKeFile();
       renderTable();
       this.reset();
       document.getElementById('nama').focus();
@@ -427,7 +415,6 @@
       if (!confirm('Hapus semua barang dari katalog?')) return;
       dataBarang = [];
       simpanKeLocal();
-      simpanKeFile();
       renderTable();
       tunjukkanToast('Semua barang berhasil dihapus', 'success');
     }
@@ -451,7 +438,6 @@
           if (!Array.isArray(parsed)) throw new Error('Bukan array');
           dataBarang = parsed;
           simpanKeLocal();
-          simpanKeFile();
           renderTable();
           tunjukkanToast(`Berhasil import ${parsed.length} barang`, 'success');
         } catch {

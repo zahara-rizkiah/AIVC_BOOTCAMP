@@ -315,11 +315,6 @@
     function simpan() {
       localStorage.setItem('penjualanKasir', JSON.stringify(penjualan));
       localStorage.setItem('pembelianStok', JSON.stringify(pembelian));
-      simpanDataBarang();
-    }
-
-    async function simpanDataBarang() {
-      try { await fetch('data.json', { method: 'PUT', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(dataBarang, null, 2) }); } catch {}
       localStorage.setItem('katalogBarang', JSON.stringify(dataBarang));
     }
 
